@@ -5,6 +5,13 @@ This file is used to list changes made in each version of the firefox cookbook.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [8.0.1](https://github.com/sous-chefs/firefox/compare/v8.0.0...v8.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([c2ae393](https://github.com/sous-chefs/firefox/commit/c2ae39327288acf64c41465e1004261240629797))
+
 ## [8.0.0](https://github.com/sous-chefs/firefox/compare/v7.0.0...v8.0.0) (2026-04-25)
 
 
